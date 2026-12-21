@@ -3,30 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Umar Abdulaziz Bashir - AI and Software Engineering Portfolio">
-    <title>Umar Abdulaziz Bashir | AI & Software Engineer</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Umar Abdulaziz Bashir — interdisciplinary engineer working across agricultural engineering, artificial intelligence, machine learning, and software development.">
+    <meta name="author" content="Umar Abdulaziz Bashir">
+    <meta name="theme-color" content="#ffffff">
+    <title>Umar Abdulaziz Bashir | AI/ML &amp; Agricultural Engineer</title>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Umar Abdulaziz Bashir | AI/ML &amp; Agricultural Engineer">
+    <meta property="og:description" content="Interdisciplinary engineer building accessible technologies across agriculture, AI, and software development.">
+    <meta property="og:image" content="https://umarabdul270.github.io/profilepicture.jpg">
+    <meta property="og:url" content="https://umarabdul270.github.io/">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Umar Abdulaziz Bashir | AI/ML &amp; Agricultural Engineer">
+    <meta name="twitter:description" content="Interdisciplinary engineer building accessible technologies across agriculture, AI, and software development.">
+    <meta name="twitter:image" content="https://umarabdul270.github.io/profilepicture.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+
+    <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css?v=2">
+
+    <!-- Mark JS as available so reveal animations only hide content when supported -->
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+    <a href="#about" class="skip-link">Skip to content</a>
+
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
         <div class="container">
-            <div class="nav-brand">
-                <h2>Umar Abdulaziz Bashir</h2>
-            </div>
-            <ul class="nav-menu">
+            <a href="#hero" class="nav-brand">Umar Abdulaziz Bashir</a>
+            <ul class="nav-menu" id="nav-menu">
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#cad">CAD</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#recognition">Recognition</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="hamburger">
+            <button class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     </nav>
 
@@ -34,28 +65,33 @@
     <section class="hero" id="hero">
         <div class="container">
             <div class="hero-content">
-                <h1 class="hero-title">Hi, I'm <span class="gradient-text">Umar Abdulaziz Bashir</span></h1>
-                <p class="hero-subtitle">AI & Machine Learning Engineer | Backend Developer</p>
-                <p class="hero-description">
-                    Forward-thinking AI and software engineer with strong grounding in computer applications, 
-                    backend systems, and applied machine learning. Proven ability to translate data and ideas 
-                    into intelligent products with impact across agriculture, finance, emergency response, 
-                    and student communities.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                <div class="hero-avatar">
+                    <img src="profilepicture.jpg" alt="Portrait of Umar Abdulaziz Bashir" width="220" height="220">
                 </div>
-                <div class="social-links">
-                    <a href="mailto:umarabdulazizbashir@gmail.com" target="_blank" title="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/abdulaziz-bashir-umar" target="_blank" title="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/Umarabdul270" target="_blank" title="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
+                <div class="hero-text">
+                    <h1 class="hero-title">Hi, I'm <span class="gradient-text">Umar Abdulaziz Bashir</span></h1>
+                    <p class="hero-subtitle">AI/ML Engineer | Agricultural Engineer | Software Developer</p>
+                    <p class="hero-description">
+                        Interdisciplinary engineer combining engineering design, artificial intelligence,
+                        machine learning, embedded systems, and software development to build accessible
+                        technologies that improve agricultural productivity, food quality, and
+                        sustainability across Nigeria and Africa.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                        <a href="#projects" class="btn btn-secondary">View Projects</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="mailto:umarabdulazizbashir@gmail.com" title="Email" aria-label="Email Umar">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abdulaziz-bashir-umar" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile">
+                            <i class="fab fa-linkedin" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://github.com/Umarabdul270" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub profile">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -64,30 +100,46 @@
     <!-- About Section -->
     <section class="about" id="about">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-content reveal">
                 <div class="about-text">
                     <p>
-                        I am a passionate AI and Software Engineer currently pursuing a Bachelor of Computer Applications (BCA) 
-                        at Amrita School of Engineering, India. With hands-on experience in developing real-world AI solutions, 
-                        scalable APIs, and end-to-end systems, I specialize in backend development and machine learning applications.
+                        I'm an interdisciplinary engineering and computing professional with academic
+                        backgrounds in Agricultural and Bio-resources Engineering and Computer Applications.
+                        I hold a B.Eng. in Agricultural and Bio-resources Engineering from Ahmadu Bello
+                        University, Zaria (CGPA 4.37/5.00), and a Bachelor of Computer Applications from
+                        Amrita School of Computing, India (CGPA 7.34/10.00).
                     </p>
                     <p>
-                        My work spans across various domains including agriculture (crop disease detection), finance (feedback systems), 
-                        and social platforms (backend APIs). I'm dedicated to building intelligent products that create meaningful 
-                        impact and solve real-world problems.
+                        I was recognised as Best Graduating Student in the Department of Agricultural and
+                        Bio-resources Engineering and received the Best Undergraduate Project award. My work
+                        combines engineering design, computational modelling, AI, machine learning, embedded
+                        systems, IoT, and software development — spanning agricultural automation, computer
+                        vision, crop disease detection, optical sensing, food quality inspection, and
+                        irrigation simulation.
+                    </p>
+                    <p>
+                        I'm interested in developing accessible engineering technologies that improve
+                        agricultural productivity, food quality, environmental sustainability, and
+                        technology adoption across Nigeria and Africa.
                     </p>
                     <div class="location-info">
-                        <i class="fas fa-map-marker-alt"></i>
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
                         <span>Zaria, Kaduna, Nigeria</span>
                     </div>
                 </div>
                 <div class="education-card">
-                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <h3><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</h3>
+                    <div class="education-item">
+                        <h4>B.Eng. Agricultural and Bio-resources Engineering</h4>
+                        <p class="institution">Ahmadu Bello University, Zaria, Nigeria</p>
+                        <p class="date">2022 – 2026 · CGPA 4.37/5.00 · Second Class Upper</p>
+                        <p class="date">Best Graduating Student · Best Undergraduate Project</p>
+                    </div>
                     <div class="education-item">
                         <h4>Bachelor of Computer Applications (BCA)</h4>
-                        <p class="institution">Amrita School of Engineering, India</p>
-                        <p class="date">2021 - Present (Online)</p>
+                        <p class="institution">Amrita School of Computing, India</p>
+                        <p class="date">2022 – 2026 · CGPA 7.34/10.00 · First Class Honour</p>
                     </div>
                 </div>
             </div>
@@ -97,39 +149,40 @@
     <!-- Experience Section -->
     <section class="experience" id="experience">
         <div class="container">
-            <h2 class="section-title">Professional Experience</h2>
+            <h2 class="section-title reveal">Professional Experience</h2>
             <div class="timeline">
-                <div class="timeline-item">
+                <div class="timeline-item reveal">
                     <div class="timeline-content">
-                        <h3>AI and Machine Learning Engineer</h3>
-                        <h4>NomaApp | Nigeria</h4>
-                        <p>
-                            Developed and integrated AI-driven features into a production application environment. 
-                            Worked across data preprocessing, feature engineering, model training, evaluation, and 
-                            backend integration using API-driven architectures. Collaborated with cross-functional 
-                            teams to deliver reliable and responsible AI solutions.
-                        </p>
+                        <h3>AI &amp; Machine Learning Engineer | Backend Developer</h3>
+                        <h4>NomaApp AI · Project-based</h4>
+                        <ul>
+                            <li>Contributing to an AI-powered agricultural technology platform for crop disease recognition and treatment information for farmers.</li>
+                            <li>Developing and integrating machine learning models for maize, rice, and bean disease classification.</li>
+                            <li>Working with Python-based ML workflows and backend technologies, including FastAPI model integration and API development.</li>
+                            <li>Participating in workflows for distinguishing valid crop images from out-of-distribution inputs, plus agricultural extension and marketplace functionality.</li>
+                        </ul>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item reveal">
                     <div class="timeline-content">
-                        <h3>AI and Machine Learning Intern</h3>
-                        <h4>EduNet Foundation</h4>
-                        <p>
-                            Built a deep learning crop disease detection model, handling dataset preparation, training, 
-                            validation, and performance evaluation. Focused on early disease detection to support 
-                            improved agricultural decision-making.
-                        </p>
+                        <h3>Artificial Intelligence &amp; Machine Learning Intern</h3>
+                        <h4>Edunet Foundation · Completed</h4>
+                        <ul>
+                            <li>Participated in structured AI and machine learning training and practical learning activities.</li>
+                            <li>Developed exposure to machine learning concepts, computational problem-solving, and applied AI workflows.</li>
+                        </ul>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item reveal">
                     <div class="timeline-content">
-                        <h3>Python Development Intern</h3>
-                        <h4>Cognifyz Technologies</h4>
-                        <p>
-                            Developed Python-based automation and data processing solutions while improving code 
-                            quality through debugging and optimization.
-                        </p>
+                        <h3>Students Industrial Work Experience Scheme (SIWES)</h3>
+                        <h4>Samaru College of Agriculture, Zaria · Jul – Dec 2025</h4>
+                        <ul>
+                            <li>Participated in practical agricultural and agronomic activities, including crop establishment, field monitoring, and production operations.</li>
+                            <li>Gained exposure to irrigation and agricultural water management, waterlogging management, intercropping, harvesting, and produce marketing.</li>
+                            <li>Worked around several crops including grape, mango, orange, papaya, cowpea, and watermelon.</li>
+                            <li>Observed solar-powered irrigation installation activities at the Institute for Agricultural Research.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -139,80 +192,205 @@
     <!-- Projects Section -->
     <section class="projects" id="projects">
         <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
+            <h2 class="section-title reveal">Featured Projects</h2>
             <div class="projects-grid">
-                <div class="project-card">
+                <div class="project-card reveal">
                     <div class="project-icon">
-                        <i class="fas fa-leaf"></i>
+                        <i class="fas fa-flask" aria-hidden="true"></i>
                     </div>
-                    <h3>Crop Disease Detection System</h3>
-                    <p class="project-tech">Deep Learning | TensorFlow | Computer Vision</p>
+                    <h3>OleoLens</h3>
+                    <p class="project-tech">ESP32 | C++ | Optical Sensing | Anomaly Detection</p>
                     <p>
-                        Designed and trained a deep learning model to predict crop diseases, enabling early 
-                        detection and data-driven farm management for improved agricultural outcomes.
+                        Battery-powered handheld optical device for screening palm oil adulteration using
+                        blue/green LED absorbance and a TCS34725 colour sensor. ESP32 firmware implements
+                        cuvette blanking, reference calibration, and a Mahalanobis-distance scoring model
+                        that classifies samples as Reference Like, Screen Flag, or Repeat — with a custom
+                        circuit, 3D-printed enclosure, and rechargeable power system.
                     </p>
-                    <a href="https://github.com/Umarabdul270/crop-disease-detection" class="project-link" target="_blank">
-                        View on GitHub <i class="fas fa-arrow-right"></i>
+                    <a href="https://oleolens.vercel.app/" class="project-link" target="_blank" rel="noopener noreferrer">
+                        Visit Website <i class="fas fa-arrow-right" aria-hidden="true"></i>
                     </a>
                 </div>
-                <div class="project-card">
+                <div class="project-card reveal">
                     <div class="project-icon">
-                        <i class="fas fa-server"></i>
+                        <i class="fas fa-leaf" aria-hidden="true"></i>
+                    </div>
+                    <h3>NomaApp AI</h3>
+                    <p class="project-tech">TensorFlow | CNN | FastAPI | Computer Vision</p>
+                    <p>
+                        AI-powered crop disease recognition platform for farmers. CNN models classify
+                        maize, rice, and bean diseases across 10 classes (6,987 training images), reaching
+                        approximately 93.25% validation accuracy, with out-of-distribution image rejection
+                        and FastAPI backend integration.
+                    </p>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-icon">
+                        <i class="fas fa-cogs" aria-hidden="true"></i>
+                    </div>
+                    <h3>Automatic Produce Sorter</h3>
+                    <p class="project-tech">Arduino | TCS230 | Ultrasonic Sensing | Motors</p>
+                    <p>
+                        Automated agricultural produce sorting system integrating mechanical components,
+                        colour and ultrasonic sensing, and intelligent classification on Arduino-based
+                        control systems. Recognised as Best Undergraduate Project.
+                    </p>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-icon">
+                        <i class="fas fa-tint" aria-hidden="true"></i>
+                    </div>
+                    <h3>Irrigation Simulation Software</h3>
+                    <p class="project-tech">Engineering Software | Hydraulic Modelling</p>
+                    <p>
+                        Software for simulating surface irrigation systems using computational methods and
+                        agricultural water management principles — applying irrigation hydraulics to support
+                        system understanding, evaluation, and design.
+                    </p>
+                    <a href="https://sism.vercel.app/" class="project-link" target="_blank" rel="noopener noreferrer">
+                        Visit Website <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-icon">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                    </div>
+                    <h3>Automated Quality Inspection</h3>
+                    <p class="project-tech">Machine Learning | Computer Vision</p>
+                    <p>
+                        Machine learning model for automated, image-based quality inspection — improving
+                        the consistency and efficiency of quality evaluation. Developed under the
+                        3MTT × WES mentorship programme.
+                    </p>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-icon">
+                        <i class="fas fa-virus" aria-hidden="true"></i>
+                    </div>
+                    <h3>Cassava Leaf Disease Classification</h3>
+                    <p class="project-tech">PyTorch | TIMM | EfficientNet-B0 | Kaggle</p>
+                    <p>
+                        Five-class cassava leaf disease classification workflow using deep learning with
+                        the EfficientNet-B0 architecture, trained and evaluated through Python-based
+                        machine learning and computer vision workflows.
+                    </p>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-icon">
+                        <i class="fas fa-warehouse" aria-hidden="true"></i>
+                    </div>
+                    <h3>Granifive</h3>
+                    <p class="project-tech">ESP32 | DHT22 | OLED | Wokwi</p>
+                    <p>
+                        IoT-based grain storage monitoring system tracking temperature and humidity
+                        conditions with OLED display output — prototyped in Wokwi under The Bridge
+                        Programme.
+                    </p>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-icon">
+                        <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                    </div>
+                    <h3>AgroSure AI</h3>
+                    <p class="project-tech">LLM | Multilingual | Agricultural Insurance</p>
+                    <p>
+                        AI-assisted platform for communicating agricultural insurance information to
+                        farmers using large language models, focused on accessible multilingual delivery
+                        in Hausa, Fulfulde, and English.
+                    </p>
+                    <a href="https://github.com/Umarabdul270/AgroSure" class="project-link" target="_blank" rel="noopener noreferrer">
+                        View on GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-icon">
+                        <i class="fas fa-server" aria-hidden="true"></i>
                     </div>
                     <h3>Social Media Backend API</h3>
                     <p class="project-tech">FastAPI | Python | PostgreSQL</p>
                     <p>
-                        Built a complete end-to-end backend social media API with authentication, content management, 
-                        and scalable RESTful endpoints following best practices.
+                        Built a complete end-to-end backend social media API with authentication,
+                        content management, and scalable RESTful endpoints following best practices.
                     </p>
-                    <a href="https://github.com/Umarabdul270/social-media-api" class="project-link" target="_blank">
-                        View on GitHub <i class="fas fa-arrow-right"></i>
+                    <a href="https://github.com/Umarabdul270/social-media-api" class="project-link" target="_blank" rel="noopener noreferrer">
+                        View on GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i>
                     </a>
                 </div>
-                <div class="project-card">
+                <div class="project-card reveal">
                     <div class="project-icon">
-                        <i class="fas fa-comments"></i>
+                        <i class="fas fa-comments" aria-hidden="true"></i>
                     </div>
-                    <h3>Feedback & Chat Systems</h3>
+                    <h3>Feedback &amp; Chat Systems</h3>
                     <p class="project-tech">Python | FastAPI | WebSockets</p>
                     <p>
-                        Developed digital feedback and chat systems for Wema Bank Hackaholics and NUESA ABU 
-                        to collect, manage, and analyze user input, improving engagement and service insight.
+                        Developed digital feedback and chat systems for Wema Bank Hackaholics and
+                        NUESA ABU to collect, manage, and analyze user input, improving engagement
+                        and service insight.
                     </p>
-                    <a href="https://github.com/Umarabdul270/feedback-systems" class="project-link" target="_blank">
-                        View on GitHub <i class="fas fa-arrow-right"></i>
+                    <a href="https://github.com/Umarabdul270/feedback-systems" class="project-link" target="_blank" rel="noopener noreferrer">
+                        View on GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i>
                     </a>
                 </div>
-                <div class="project-card">
+                <div class="project-card reveal">
                     <div class="project-icon">
-                        <i class="fas fa-shield-alt"></i>
+                        <i class="fas fa-globe" aria-hidden="true"></i>
                     </div>
-                    <h3>AgroSure AI</h3>
-                    <p class="project-tech">LLM | OpenAI GPT-4 | Risk Assessment</p>
-                    <p>
-                        LLM-powered risk assessment system for agricultural insurance claims using AI to classify 
-                        risk, detect potential fraud, and explain claim decisions in natural language.
-                    </p>
-                    <a href="https://github.com/Umarabdul270/AgroSure" class="project-link" target="_blank">
-                        View on GitHub <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-globe"></i>
-                    </div>
-                    <h3>NIAE Student Body WordPress Theme</h3>
+                    <h3>NIAE Student Body Theme</h3>
                     <p class="project-tech">WordPress | PHP | HTML/CSS</p>
                     <p>
-                        Designed and built a custom WordPress theme for the Nigerian Institute of Agricultural Engineers
-                        Student Body, delivering a branded, responsive web presence for student updates and community activities.
+                        Custom WordPress theme for the Nigerian Institute of Agricultural Engineers
+                        Student Body, delivering a branded, responsive web presence for student
+                        updates and community activities.
                     </p>
-                    <a href="https://sb.niae.net/" class="project-link" target="_blank">
-                        View Live Site <i class="fas fa-arrow-right"></i>
+                    <a href="https://sb.niae.net/" class="project-link" target="_blank" rel="noopener noreferrer">
+                        View Live Site <i class="fas fa-arrow-right" aria-hidden="true"></i>
                     </a>
-                    <a href="https://github.com/Umarabdul270/wp-theme-niae" class="project-link" target="_blank">
-                        View on GitHub <i class="fas fa-arrow-right"></i>
+                    <a href="https://github.com/Umarabdul270/wp-theme-niae" class="project-link" target="_blank" rel="noopener noreferrer">
+                        View on GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i>
                     </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAD Projects Section -->
+    <section class="cad" id="cad">
+        <div class="container">
+            <h2 class="section-title reveal">CAD Projects</h2>
+            <p class="cad-intro reveal">
+                Interactive 3D models designed in Autodesk Fusion 360 — pan, zoom, and inspect
+                each design directly in your browser.
+            </p>
+            <div class="cad-grid">
+                <div class="cad-card reveal">
+                    <div class="cad-frame">
+                        <iframe src="https://engineering35.autodesk360.com/shares/public/SH0b002QT4f665d759cf64643151731a0cab?mode=embed"
+                                title="Autodesk Fusion 360 CAD model 1" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="cad-card reveal">
+                    <div class="cad-frame">
+                        <iframe src="https://engineering35.autodesk360.com/shares/public/SH0b002QT4f665d759cf11dff059d949c9a0?mode=embed"
+                                title="Autodesk Fusion 360 CAD model 2" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="cad-card reveal">
+                    <div class="cad-frame">
+                        <iframe src="https://engineering35.autodesk360.com/shares/public/SH90d2dQT28d5b6028110fefbdcbb95bacf4?mode=embed"
+                                title="Autodesk Fusion 360 CAD model 3" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="cad-card reveal">
+                    <div class="cad-frame">
+                        <iframe src="https://engineering35.autodesk360.com/shares/public/SH90d2dQT28d5b60281129c6e55bc9076b8a?mode=embed"
+                                title="Autodesk Fusion 360 CAD model 4" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="cad-card reveal">
+                    <div class="cad-frame">
+                        <iframe src="https://engineering35.autodesk360.com/shares/public/SH0b002QT4f665d759cfb8602fe8d204515a?mode=embed"
+                                title="Autodesk Fusion 360 CAD model 5" loading="lazy" allowfullscreen></iframe>
+                    </div>
                 </div>
             </div>
         </div>
@@ -221,53 +399,150 @@
     <!-- Skills Section -->
     <section class="skills" id="skills">
         <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
+            <h2 class="section-title reveal">Technical Skills</h2>
             <div class="skills-grid">
-                <div class="skill-category">
-                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-code" aria-hidden="true"></i> Programming &amp; Software Development</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Python</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">HTML & CSS</span>
+                        <span class="skill-tag">C++ / Arduino</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">Django</span>
+                        <span class="skill-tag">React &amp; Next.js</span>
+                        <span class="skill-tag">Backend Development</span>
+                        <span class="skill-tag">Git &amp; GitHub</span>
                     </div>
                 </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-robot"></i> AI & Machine Learning</h3>
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-robot" aria-hidden="true"></i> Artificial Intelligence &amp; ML</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Machine Learning</span>
                         <span class="skill-tag">Deep Learning</span>
-                        <span class="skill-tag">Data Preprocessing</span>
-                        <span class="skill-tag">Model Training</span>
-                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Computer Vision</span>
+                        <span class="skill-tag">CNNs</span>
+                        <span class="skill-tag">Image Classification</span>
+                        <span class="skill-tag">Crop Disease Recognition</span>
+                        <span class="skill-tag">Anomaly Detection</span>
+                        <span class="skill-tag">TensorFlow / Keras</span>
+                        <span class="skill-tag">PyTorch</span>
                     </div>
                 </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-server"></i> Backend Development</h3>
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-microchip" aria-hidden="true"></i> Embedded Systems &amp; IoT</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">FastAPI</span>
-                        <span class="skill-tag">API Design</span>
-                        <span class="skill-tag">Backend Architecture</span>
-                        <span class="skill-tag">RESTful APIs</span>
+                        <span class="skill-tag">ESP32</span>
+                        <span class="skill-tag">Arduino</span>
+                        <span class="skill-tag">Sensor Integration</span>
+                        <span class="skill-tag">I²C</span>
+                        <span class="skill-tag">OLED Displays</span>
+                        <span class="skill-tag">Electronic Prototyping</span>
+                        <span class="skill-tag">IoT Systems</span>
                     </div>
                 </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-tools"></i> Tools & Frameworks</h3>
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-cube" aria-hidden="true"></i> Engineering Design &amp; CAD</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">Git & GitHub</span>
-                        <span class="skill-tag">React Basics</span>
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">OpenAI API</span>
+                        <span class="skill-tag">Autodesk Fusion 360</span>
+                        <span class="skill-tag">Mechanical Design</span>
+                        <span class="skill-tag">3D Modelling</span>
+                        <span class="skill-tag">Enclosure Design</span>
+                        <span class="skill-tag">Circuit Schematics</span>
+                        <span class="skill-tag">Veroboard Layout</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-seedling" aria-hidden="true"></i> Agricultural Engineering</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Machinery &amp; Automation</span>
+                        <span class="skill-tag">Irrigation Engineering</span>
+                        <span class="skill-tag">Water Management</span>
+                        <span class="skill-tag">Postharvest Engineering</span>
+                        <span class="skill-tag">Food Quality Assessment</span>
+                        <span class="skill-tag">Renewable Energy</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-laptop" aria-hidden="true"></i> Computing &amp; Digital Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Jupyter Notebook</span>
+                        <span class="skill-tag">Google Cloud</span>
+                        <span class="skill-tag">Wokwi</span>
+                        <span class="skill-tag">Computational Modelling</span>
+                        <span class="skill-tag">Microsoft Office</span>
                     </div>
                 </div>
             </div>
-            <div class="focus-areas">
-                <h3>Career Focus</h3>
+            <div class="focus-areas reveal">
+                <h3>Research Interests</h3>
                 <ul>
-                    <li><i class="fas fa-check-circle"></i> AI and Machine Learning Engineering</li>
-                    <li><i class="fas fa-check-circle"></i> Backend and Software Engineering</li>
-                    <li><i class="fas fa-check-circle"></i> Applied AI for Social Impact</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Artificial Intelligence in Agriculture</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Computer Vision &amp; Deep Learning</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Precision Agriculture &amp; Smart Farming</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Agricultural Automation &amp; Robotics</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Food Quality Assessment &amp; Optical Sensing</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Renewable Energy &amp; Sustainable Systems</li>
                 </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recognition Section -->
+    <section class="recognition" id="recognition">
+        <div class="container">
+            <h2 class="section-title reveal">Recognition &amp; Leadership</h2>
+            <div class="skills-grid">
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-certificate" aria-hidden="true"></i> Certifications &amp; Training</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Cisco IT Essentials (2022)</span>
+                        <span class="skill-tag">CCNA I</span>
+                        <span class="skill-tag">Edunet AI/ML Internship</span>
+                        <span class="skill-tag">Google Cloud Computing</span>
+                        <span class="skill-tag">ML Training — Marven Analytics</span>
+                        <span class="skill-tag">AI in Agriculture — Udemy</span>
+                        <span class="skill-tag">DeepTech Ready — COVI (91%)</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-award" aria-hidden="true"></i> Fellowships &amp; Scholarships</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Bridge Fellow (2026)</span>
+                        <span class="skill-tag">3MTT Cohort 3 Fellow</span>
+                        <span class="skill-tag">Millennium Fellow (2025)</span>
+                        <span class="skill-tag">Kectil Scholar (2026)</span>
+                        <span class="skill-tag">3MTT × WES Mentorship</span>
+                        <span class="skill-tag">Master the Mic C2 Team Lead</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-trophy" aria-hidden="true"></i> Awards &amp; Honours</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Best Graduating Student, ABU</span>
+                        <span class="skill-tag">Best Undergraduate Project, ABU</span>
+                        <span class="skill-tag">3MTT Laptop Impact Challenge Winner (2026)</span>
+                        <span class="skill-tag">Afara Bridge Rose Best Impact Award</span>
+                        <span class="skill-tag">NUESA Weekly Spotlight</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-users" aria-hidden="true"></i> Leadership &amp; Service</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">President, MUROSA-ABU (2025–26)</span>
+                        <span class="skill-tag">Secretary General, NUESA-ABU</span>
+                        <span class="skill-tag">Class Representative, ABU (2022–26)</span>
+                        <span class="skill-tag">Mentored 100+ students</span>
+                        <span class="skill-tag">Kectil Kaduna: 100 → 900 beneficiaries</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-handshake" aria-hidden="true"></i> Memberships &amp; Community</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Graduate Member, NSE (GMNSE)</span>
+                        <span class="skill-tag">COREN Pupil Engineer (P-COREN)</span>
+                        <span class="skill-tag">Leaders Africa Research Workshop (2025)</span>
+                        <span class="skill-tag">Educational Outreach via Kectil</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -275,39 +550,41 @@
     <!-- Contact Section -->
     <section class="contact" id="contact">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
+            <h2 class="section-title reveal">Get In Touch</h2>
             <div class="contact-content">
-                <p class="contact-intro">
-                    I'm always interested in hearing about new opportunities, collaborations, or just having a chat 
-                    about technology and AI. Feel free to reach out!
+                <p class="contact-intro reveal">
+                    I aim to contribute innovative engineering and intelligent computing solutions to
+                    agriculture, food systems, and industrial development — particularly in Nigeria and
+                    across Africa. I'm open to opportunities, collaborations, and conversations about
+                    technology. Feel free to reach out!
                 </p>
                 <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
+                    <div class="contact-item reveal">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                         <div>
                             <h4>Email</h4>
                             <a href="mailto:umarabdulazizbashir@gmail.com">umarabdulazizbashir@gmail.com</a>
                         </div>
                     </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
+                    <div class="contact-item reveal">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
                         <div>
                             <h4>Phone</h4>
                             <a href="tel:+2347037011296">+234 703 701 1296</a>
                         </div>
                     </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
+                    <div class="contact-item reveal">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
                         <div>
                             <h4>Location</h4>
                             <p>Zaria, Kaduna, Nigeria</p>
                         </div>
                     </div>
-                    <div class="contact-item">
-                        <i class="fab fa-linkedin"></i>
+                    <div class="contact-item reveal">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
                         <div>
                             <h4>LinkedIn</h4>
-                            <a href="https://www.linkedin.com/in/abdulaziz-bashir-umar" target="_blank">Connect with me</a>
+                            <a href="https://www.linkedin.com/in/abdulaziz-bashir-umar" target="_blank" rel="noopener noreferrer">Connect with me</a>
                         </div>
                     </div>
                 </div>
@@ -318,15 +595,16 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Umar Abdulaziz Bashir. All rights reserved.</p>
+            <p>&copy; 2026 Umar Abdulaziz Bashir. All rights reserved.</p>
             <div class="footer-links">
-                <a href="https://github.com/Umarabdul270" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/abdulaziz-bashir-umar" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:umarabdulazizbashir@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/Umarabdul270" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><i class="fab fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/abdulaziz-bashir-umar" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                <a href="mailto:umarabdulazizbashir@gmail.com" aria-label="Email Umar"><i class="fas fa-envelope" aria-hidden="true"></i></a>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=2" defer></script>
 </body>
 </html>
+tml>

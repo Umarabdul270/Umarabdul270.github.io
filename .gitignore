@@ -1,0 +1,14 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Build artifacts (not used by this static site, but kept safe)
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
